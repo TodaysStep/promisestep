@@ -35,6 +35,8 @@ The visual direction is restrained editorial typography, warm paper, clear botan
 See [Presentation Blueprint](docs/PRESENTATION_BLUEPRINT.md) and [Editorial & Accessibility](docs/EDITORIAL_AND_ACCESSIBILITY.md).
 
 ## Actual source and release standing
+Jericho Compass integration requirements are recorded in [docs/JERICHO_COMPASS_INTEGRATION.md](docs/JERICHO_COMPASS_INTEGRATION.md). No SDK or production service code has been changed because the complete producing source and release reconciliation remain open.
+
 
 | Surface | Established standing |
 | --- | --- |
